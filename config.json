@@ -1,0 +1,34 @@
+{
+  "mexc": {
+    "api_key":    "ddaceea3244b48c2bc2ad44f244ab20b",
+    "secret_key": "mx0vglsbMyaDcVexZ7"
+  },
+
+  "groq": {
+    "api_key": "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"
+  },
+
+  "telegram": {
+    "bot_token": "8294264714:AAGUiDQefwd4Ta6ep0ghiK4RO2up_wVlbts",
+    "chat_id":   "8100943628"
+  },
+
+  "trading": {
+    "symbol":             "BTC/USDT:USDT",
+    "leverage":           10,
+    "trade_size_usdt":    0.1,
+    "take_profit_pct":    8.0,
+    "stop_loss_pct":      4.0,
+    "max_daily_loss_pct": -5.0
+  },
+
+  "strategy": {
+    "price_change_threshold":      0.3,
+    "volume_change_threshold":     1.1,
+    "rsi_overbought":              70,
+    "rsi_oversold":                30,
+    "cooldown_seconds":            60,
+    "pause_on_consecutive_losses": 3,
+    "pause_duration_seconds":      600
+  }
+}

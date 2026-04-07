@@ -1,0 +1,7 @@
+# MEXC Futures Auto Trading Bot - Dependencies
+# Python >= 3.9 required
+
+ccxt==4.3.82
+groq==0.9.0
+numpy==1.26.4
+requests==2.31.0
